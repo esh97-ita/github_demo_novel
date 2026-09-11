@@ -1,3 +1,5 @@
+CHARACTERS
+-----------
 gatsby
 nick
 daisy
